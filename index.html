@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasya & Citra - 3rd Anniversary</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">R & C</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link" data-page="gallery">Galeri</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#savings" class="nav-link" data-page="savings">Tabungan</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-page="about">Tentang Kami</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+     Home Page 
+    <section id="home" class="page active">
+        <div class="hero-section">
+            <div class="hero-content">
+                <div class="anniversary-badge">
+                    <span class="badge-text">3rd Anniversary</span>
+                </div>
+                <h1 class="hero-title">Rasya & Citra</h1>
+                <p class="hero-subtitle">Celebrating 3 Beautiful Years Together</p>
+                <div class="couple-photo">
+                    <div class="photo-frame">
+                        <img src="/placeholder.svg?height=300&width=300" alt="Rasya & Citra" class="couple-img">
+                    </div>
+                </div>
+                <div class="anniversary-message">
+                    <p class="message-text">
+                        "Tiga tahun yang penuh dengan cinta, tawa, dan kenangan indah. 
+                        Terima kasih telah menjadi bagian terbaik dalam hidup ini. 
+                        Mari kita terus menulis cerita cinta yang lebih indah lagi."
+                    </p>
+                </div>
+                <div class="floating-hearts">
+                    <div class="heart heart-1">💕</div>
+                    <div class="heart heart-2">💖</div>
+                    <div class="heart heart-3">💝</div>
+                    <div class="heart heart-4">💗</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Gallery Page 
+    <section id="gallery" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h2 class="page-title">Galeri Kenangan</h2>
+                <p class="page-subtitle">Koleksi momen indah kita bersama</p>
+            </div>
+            
+            <div class="upload-section">
+                <div class="upload-box">
+                    <input type="file" id="fileInput" accept="image/*,video/*" multiple style="display: none;">
+                    <button class="upload-btn" onclick="document.getElementById('fileInput').click()">
+                        <span class="upload-icon">📷</span>
+                        Upload Foto/Video
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                 Gallery items will be dynamically added here 
+            </div>
+        </div>
+    </section>
+
+     Savings Page 
+    <section id="savings" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h2 class="page-title">Tabungan Pernikahan</h2>
+                <p class="page-subtitle">Merencanakan masa depan bersama</p>
+            </div>
+
+            <div class="savings-summary">
+                <div class="summary-card">
+                    <h3>Total Saldo</h3>
+                    <div class="balance-amount" id="totalBalance">Rp 0</div>
+                </div>
+            </div>
+
+            <div class="savings-form">
+                <div class="form-row">
+                    <input type="date" id="savingsDate" class="form-input">
+                    <input type="text" id="savingsDescription" placeholder="Keterangan" class="form-input">
+                    <input type="number" id="savingsIncome" placeholder="Pemasukkan" class="form-input">
+                    <input type="number" id="savingsExpense" placeholder="Pengeluaran" class="form-input">
+                    <button class="add-btn" onclick="addSavingsEntry()">Tambah</button>
+                </div>
+            </div>
+
+            <div class="savings-table-container">
+                <table class="savings-table">
+                    <thead>
+                        <tr>
+                            <th>Tanggal</th>
+                            <th>Keterangan</th>
+                            <th>Pemasukkan</th>
+                            <th>Pengeluaran</th>
+                            <th>Saldo</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="savingsTableBody">
+                         Savings entries will be dynamically added here 
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+     About Page 
+    <section id="about" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h2 class="page-title">Tentang Kami</h2>
+                <p class="page-subtitle">Cerita cinta Rasya & Citra</p>
+            </div>
+
+            <div class="about-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <h3>Pertemuan Pertama</h3>
+                            <p>Takdir mempertemukan kita di tempat yang tak terduga. Satu pandangan mata, dan hati ini sudah tahu bahwa kamu adalah orang yang istimewa.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <h3>Menjadi Sepasang Kekasih</h3>
+                            <p>Setelah berbulan-bulan saling mengenal, akhirnya kita memutuskan untuk menjalani hubungan yang serius. Hari itu adalah awal dari petualangan cinta kita.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023</div>
+                        <div class="timeline-content">
+                            <h3>Anniversary Pertama</h3>
+                            <p>Satu tahun berlalu dengan penuh kebahagiaan. Kita belajar saling memahami, saling mendukung, dan saling mencintai dengan tulus.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024</div>
+                        <div class="timeline-content">
+                            <h3>Anniversary Kedua</h3>
+                            <p>Dua tahun bersama telah mengajarkan kita arti kesabaran, pengertian, dan komitmen. Cinta kita semakin kuat dan dewasa.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item active">
+                        <div class="timeline-date">2025</div>
+                        <div class="timeline-content">
+                            <h3>Anniversary Ketiga</h3>
+                            <p>Hari ini, kita merayakan 3 tahun perjalanan cinta yang luar biasa. Terima kasih telah menjadi partner terbaik dalam hidup ini. Mari kita lanjutkan perjalanan menuju altar suci.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-quotes">
+                    <div class="quote-card">
+                        <p>"Cinta sejati bukan tentang menjadi sempurna, tapi tentang menerima ketidaksempurnaan satu sama lain dan tumbuh bersama."</p>
+                        <span class="quote-author">- Rasya & Citra</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Modal for viewing images/videos 
+    <div id="mediaModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalMediaContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
